@@ -2,7 +2,7 @@
 
 **Local-first, zero-telemetry visual clipboard manager & universal file previewer for macOS, Windows 10 & 11, and Linux.**
 
-[Website](https://ohmypaste.com) | [Founders Early Bird](https://ohmypaste.com/#pricing) | [vs Paste](https://ohmypaste.com/vs/paste/) | [Windows](https://ohmypaste.com/windows-clipboard-manager/) | [Linux](https://ohmypaste.com/linux-clipboard-manager/)
+[Website](https://ohmypaste.com) | [Founders Early Bird](https://ohmypaste.com/#pricing) | [vs Paste](https://ohmypaste.com/vs/paste/) | [macOS](https://ohmypaste.com/mac-clipboard-manager/) | [Windows](https://ohmypaste.com/windows-clipboard-manager/) | [Linux](https://ohmypaste.com/linux-clipboard-manager/)
 
 ---
 
@@ -33,8 +33,8 @@ Start with a **14-day free trial** — no credit card required.
 
 | Plan | Founders Early Bird | Regular Price | Devices |
 | :--- | :--- | :--- | :--- |
-| **Annual** | **.99 / yr** (locked forever) | .99 / yr | Up to 5 devices (macOS, Windows & Linux) |
-| **Lifetime** | **.99 one-time** |  one-time | Up to 5 devices (macOS, Windows & Linux) |
+| **Annual** | **14.99$ / yr** (locked forever) | **19.99$ / yr** | Up to 5 devices (macOS, Windows & Linux) |
+| **Lifetime** | **34.99$ / one-time** |  **49$ / one-time** | Up to 5 devices (macOS, Windows & Linux) |
 
 ## Links
 
